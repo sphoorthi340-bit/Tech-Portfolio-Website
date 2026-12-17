@@ -1,73 +1,32 @@
-# Shashank Sphoorthi — Personal Portfolio Website 🌐
+# Shashank Sphoorthi — engineering portfolio
 
-A personal portfolio website showcasing my work in ECE, Embedded Systems, Edge AI, IoT, and AIoT systems. Built with vanilla HTML, CSS, and JavaScript — no frameworks, no build step.
+A static HTML, CSS and JavaScript portfolio for an Electronics and Communication Engineering undergraduate pursuing embedded systems, hardware validation, digital systems, IoT and intelligent engineering applications.
 
-**Live site:** [sphoorthi340-bit.github.io/Tech-Portfolio-Website](https://sphoorthi340-bit.github.io/Tech-Portfolio-Website)
+## Local review
 
-## What's inside
-
-- **Hero** — Animated particle mesh (represents ESP-NOW mesh topology), typewriter cycling through my focus areas, key stats.
-- **About** — Who I am, what I build, and what I'm looking for.
-- **Projects** — Four builds with architecture diagrams and real technical details:
-  - **Sahayak** — Offline-first AIoT disaster response system (Kaggle × Google DeepMind Hackathon, 1st place). ESP-NOW mesh + Gemma 4 + FastAPI + React PWA.
-  - **ESP32 Encrypted Chat** — P2P encrypted terminal over ESP-NOW. AES-128-ECB + ChaCha20 via mbedTLS, benchmarked at 2.3ms latency.
-  - **Op-Amp Signal Conditioning** — Analog sensor pipeline from scratch: LM35 → LM358 amplifier → RC filter → 12-bit ADC → OLED display.
-  - **Project Rebuild** — Flutter + Firebase fitness & mental health tracker. 60fps sustained, 5 decoupled feature modules.
-- **Skills** — Six grouped categories covering Embedded & Hardware, AI/ML & Edge Intelligence, Systems & Security, Backend & Full Stack, IoT Protocols & Networking, and Focus Areas.
-- **Roadmap** — Timeline from now to graduation: flagship AIoT project → embedded internship → prototype + publication → B.Tech completion.
-- **Contact** — Email, LinkedIn, GitHub. Open to embedded AI / IoT internship opportunities for Summer 2026.
-
-## File structure
-
-```text
-Tech-Portfolio-Website/
-├── index.html      # Full single-page portfolio
-├── style.css       # All styles (design tokens, layout, components, animations)
-└── README.md       # This file
+```sh
+python -m http.server 4173 --bind 127.0.0.1
 ```
 
-The site is intentionally self-contained — no npm, no bundler, no dependencies beyond Google Fonts.
+Open `http://127.0.0.1:4173/`. No build step or application dependencies. Google Fonts is optional; system font fallbacks remain available. JavaScript adds a scroll effect and content reveal, while navigation and content work without it. Reduced-motion preferences disable decorative animation.
 
-## Design system
+## Project evidence
 
-| Token | Value |
-|-------|-------|
-| Background | `#07090f` |
-| Surface | `#0d1117`, `#111827` |
-| Accent (cyan) | `#00c8ff` |
-| Secondary (purple) | `#a855f7` |
-| Success (green) | `#10b981` |
-| Display font | Syne (600–800) |
-| Code font | JetBrains Mono (300–500) |
-| Body font | DM Sans (300–500) |
+Descriptions were checked against current repository READMEs on 2026-12-17:
 
-## Deploying on GitHub Pages
+- [Sahayak-v2.0](https://github.com/sphoorthi340-bit/Sahayak-v2.0): LoRa firmware, telemetry and deterministic routing/failure scenarios. Physical radio coverage, energy and route-recovery measurements remain pending.
+- [ESP32 secure communication](https://github.com/sphoorthi340-bit/esp32-secure-communication): authenticated AES-GCM / ChaCha20-Poly1305 protocol, host reference vectors and build instructions. Earlier cipher timings do not describe the current protocol.
+- [Signal conditioning](https://github.com/sphoorthi340-bit/opamp-signal-conditioning): calibrated ADC conversion and corrected non-inverting gain; bench calibration remains pending.
+- [Rebuild](https://github.com/sphoorthi340-bit/Rebuild-Transformation-Tracker): Flutter tracking screens with Firebase setup required. No measured frame-rate claim.
+- [Related SAHAYAK prototype](https://github.com/sphoorthi340-bit/sahayak): ESP-NOW / AI dashboard software; distinct from the LoRa project.
 
-This repo already deploys via GitHub Pages. To update:
+Do not add awards, comparative costs, field results, publications or performance metrics without traceable evidence. Hardware photographs show earlier prototypes and are not current-protocol test evidence.
 
-1. Edit `index.html` or `style.css` directly (or clone and push)
-2. GitHub Pages automatically rebuilds from the `main` branch root
-3. Live at [sphoorthi340-bit.github.io/Tech-Portfolio-Website](https://sphoorthi340-bit.github.io/Tech-Portfolio-Website) within ~30 seconds
+## Review checks
 
-To set up GitHub Pages for the first time on a fork:
+- `node --check script.js`
+- Chromium at 320, 390, 768 and 1440px, with JavaScript enabled and disabled.
+- Verify primary navigation stays visible, skip link moves keyboard focus into main, content remains readable, and no horizontal overflow occurs.
+- Check reduced motion, heading order, external links and project validation limits.
 
-1. Go to **Settings** → **Pages**
-2. **Source:** Deploy from a branch
-3. **Branch:** `main` / `/ (root)`
-4. **Save**
-
-## Tech stack
-
-- **HTML5** — Semantic, accessible markup
-- **CSS3** — Custom properties, Grid, Flexbox, keyframe animations, `IntersectionObserver`-triggered fade-ups
-- **Vanilla JS** — Particle mesh canvas, typewriter effect, scroll-triggered nav
-
-## Contact
-
-**Shashank Sphoorthi** — Electronics & Communication Engineering, Vasavi College of Engineering, Hyderabad, Class of 2028.
-
-- **Email:** [Sphoorthi340@gmail.com](mailto:Sphoorthi340@gmail.com)
-- **LinkedIn:** [linkedin.com/in/shashank-sphoorthi](https://www.linkedin.com/in/shashank-sphoorthi/)
-- **GitHub:** [@sphoorthi340-bit](https://github.com/sphoorthi340-bit)
-
-> *"Build at the edge. Reason at the edge. Stay offline-first."*
+Changes in this programme are held on a review branch. Publishing or merging requires owner approval. Do not treat a pushed PR as deployment.
