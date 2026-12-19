@@ -1035,3 +1035,45 @@
         grid-template-columns: 1fr
       }
     }
+
+/* Keep navigation and content available on small screens and without scripts. */
+:root { --text-muted: #94a3b8; --purple: #c084fc; }
+section { scroll-margin-top: 110px; }
+.nav-logo { text-decoration: none; color: var(--text); }
+a:focus-visible { outline: 3px solid var(--cyan); outline-offset: 5px; border-radius: 3px; }
+.skip-link { position: fixed; top: -100px; left: 16px; z-index: 9999; padding: 12px 18px; background: var(--text); color: var(--bg); }
+.skip-link:focus { top: 12px; }
+.fade-up { opacity: 1; transform: none; }
+.fade-up.will-reveal:not(.visible) { opacity: 0; transform: translateY(28px); }
+.arch-block { overflow-wrap: anywhere; }
+.project-card, .about-grid > *, .hero-content { min-width: 0; }
+.project-links, .hero-btns { flex-wrap: wrap; }
+.hardware-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
+@media(max-width:900px) {
+  .nav-inner { flex-wrap: wrap; gap: 12px; padding: 12px 20px; }
+  .nav-links { display: flex; order: 3; width: 100%; justify-content: center; gap: 24px; }
+  .nav-links a { display: inline-block; padding: 10px 0; }
+  .nav-cta { margin-left: auto; }
+  .hero-content { padding-top: 80px; }
+  .hardware-grid { grid-template-columns: 1fr; }
+}
+@media(max-width:480px) {
+  .container { padding-left: 20px; padding-right: 20px; }
+  .hero-stats { flex-wrap: wrap; gap: 24px; }
+  .project-card { padding: 24px 18px; }
+  .stat-cards { grid-template-columns: 1fr; }
+  .stat-card.wide { grid-column: auto; }
+  h1.hero-name { font-size: clamp(36px, 10vw, 48px); }
+  .contact-link { overflow-wrap: anywhere; max-width: 100%; }
+}
+@media(prefers-reduced-motion:reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .fade-up.will-reveal:not(.visible) { opacity: 1; transform: none; }
+  #hero-canvas, .hero-typewriter .cursor, svg animate { display: none; }
+}
+@media(max-width:900px) {
+  #hero { padding-top: 180px; padding-bottom: 48px; }
+  .hero-content { padding-top: 0; }
+  .hero-scroll { display: none; }
+}
