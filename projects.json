@@ -78,7 +78,7 @@
     "credit": "Public repository maintained by S Shashank Sphoorthi; original attribution remains in the source.",
     "demo": "https://odisha-rice-predictor-i3mgr7kaaayr3nnzuspzks.streamlit.app/",
     "case": "projects/rice/",
-    "sourceRevision": "8c2ece132f6ca83cc1e7806fb0cff381090ff293"
+    "sourceRevision": "7faff8816d3698c0e77bc5dd123c79aec8178916"
   },
   {
     "id": "incident",
@@ -120,7 +120,7 @@
     "credit": "Public repository maintained by S Shashank Sphoorthi; original attribution remains in the source.",
     "demo": "https://stitchflow-guest-demo.onrender.com/",
     "case": "projects/stitch/",
-    "sourceRevision": "bf11a52a5d2d18297e968ceafe00c75267fba394"
+    "sourceRevision": "7fddb5e03a86099df91588315f184f68752046b6"
   },
   {
     "id": "decision",
@@ -160,6 +160,6 @@
     "credit": "Public repository maintained by S Shashank Sphoorthi; original attribution remains in the source.",
     "demo": "demos/rebuild/",
     "case": "projects/rebuild/",
-    "sourceRevision": "679ffd0153e29a82e334afa13775cc6021bb6bf6"
+    "sourceRevision": "f7a09cfdc5062d803707f4cb234ea74f5f70642c"
   }
 ]
