@@ -1,32 +1,28 @@
 # Shashank Sphoorthi — engineering portfolio
 
-A static HTML, CSS and JavaScript portfolio for an Electronics and Communication Engineering undergraduate pursuing embedded systems, hardware validation, digital systems, IoT and intelligent engineering applications.
+A static catalogue of embedded systems, electronics and application projects, with direct demonstrations and source-backed case studies.
 
-## Local review
+[Open the portfolio](https://sphoorthi340-bit.github.io/Tech-Portfolio-Website/)
+
+The first three labs cover LoRa routing, LM35 signal conditioning and authenticated ESP32 messages. The application catalogue includes real Streamlit inference, a real isolated Express guest shop, an offline React incident drill, deterministic notification-task replay and actual Flutter widgets with local sample data. Each page identifies its mode, validation and limitations. Original prototype photos are retained; software animations are not presented as physical measurements.
+
+## Reproduce and verify
 
 ```sh
-python -m http.server 4173 --bind 127.0.0.1
+npm ci
+npx playwright install chromium
+npm test
+node tools/serve.mjs
 ```
 
-Open `http://127.0.0.1:4173/`. No build step or application dependencies. Google Fonts is optional; system font fallbacks remain available. JavaScript adds a scroll effect and content reveal, while navigation and content work without it. Reduced-motion preferences disable decorative animation.
+The local server serves only this repository at `/Tech-Portfolio-Website/` on loopback port 4173. The browser suite checks 320, 390, 768 and 1440 px with JavaScript on/off, all eight case-study deep links, actual preview images, overflow and core hardware/replay controls. Static text navigation works without JavaScript; interactive demos clearly require their application runtime. Google Fonts on the portfolio are optional and retain system fallbacks.
 
-## Project evidence
+## Source and release
 
-Descriptions were checked against current repository READMEs on 2026-12-17:
+`projects.json` records each canonical repository, inspected revision, preview and evidence link. `projects/<id>/index.html` is a static case study; `demos/<id>/` contains the owning repository's reviewed browser artifact. Source remains in the owning repository. The explicit React sample build disables service workers. Flutter uses its documented base href, local fonts and no service worker or CDN dependency.
 
-- [Sahayak-v2.0](https://github.com/sphoorthi340-bit/Sahayak-v2.0): LoRa firmware, telemetry and deterministic routing/failure scenarios. Physical radio coverage, energy and route-recovery measurements remain pending.
-- [ESP32 secure communication](https://github.com/sphoorthi340-bit/esp32-secure-communication): authenticated AES-GCM / ChaCha20-Poly1305 protocol, host reference vectors and build instructions. Earlier cipher timings do not describe the current protocol.
-- [Signal conditioning](https://github.com/sphoorthi340-bit/opamp-signal-conditioning): calibrated ADC conversion and corrected non-inverting gain; bench calibration remains pending.
-- [Rebuild](https://github.com/sphoorthi340-bit/Rebuild-Transformation-Tracker): Flutter tracking screens with Firebase setup required. No measured frame-rate claim.
-- [Related SAHAYAK prototype](https://github.com/sphoorthi340-bit/sahayak): ESP-NOW / AI dashboard software; distinct from the LoRa project.
+To update an artifact, build/test it in its owning repository using that README, copy only its demo output to the matching folder here, update `projects.json` and the case-study source revision, then run the visitor suite. Do not copy a normal backend-dependent React build over its sample artifact. Do not regenerate model artifacts during routine Rice checks.
 
-Do not add awards, comparative costs, field results, publications or performance metrics without traceable evidence. Hardware photographs show earlier prototypes and are not current-protocol test evidence.
+This existing public GitHub Pages site publishes `main` at the repository root, so merging a portfolio PR triggers publication. `.nojekyll` preserves compiled assets. Verify public case-study paths, refresh, controls and external app journeys after release. Rollback: revert only the affected showcase merge with a normal PR; Pages then republishes its preceding artifact. No custom DNS or billing changes are required.
 
-## Review checks
-
-- `node --check script.js`
-- Chromium at 320, 390, 768 and 1440px, with JavaScript enabled and disabled.
-- Verify primary navigation stays visible, skip link moves keyboard focus into main, content remains readable, and no horizontal overflow occurs.
-- Check reduced motion, heading order, external links and project validation limits.
-
-Changes in this programme are held on a review branch. Publishing or merging requires owner approval. Do not treat a pushed PR as deployment.
+GitHub's official Pages limits were checked on 2026-12-20: public repositories are eligible on GitHub Free, published sites are limited to 1 GB, and bandwidth has a 100 GB/month soft limit. This catalogue is about 35 MB before previews. There are no paid services or keepalive jobs in the static site. Streamlit and Render availability/limits remain visible in their project pages and owning READMEs.

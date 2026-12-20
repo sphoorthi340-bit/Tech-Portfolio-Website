@@ -1,0 +1,1 @@
+{"name":"engineering-showcase","private":true,"scripts":{"test":"node tests/visitor.cjs"},"devDependencies":{"playwright":"1.62.1"}}

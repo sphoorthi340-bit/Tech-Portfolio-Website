@@ -1,0 +1,6 @@
+{
+  "repository": "esp32-secure-communication",
+  "sourceRevision": "7c159efe8a23dcee8c12cc33cf7399909cf875b2",
+  "mode": "Browser AES / recorded host ChaCha",
+  "source": "https://github.com/sphoorthi340-bit/esp32-secure-communication"
+}
