@@ -1,6 +1,6 @@
 {
   "repository": "notification-optimizer",
-  "sourceRevision": "2a5e0033bb0d824c0f0ed74c4e0d74db59402dbe",
+  "sourceRevision": "859cffb733860e53817836463c98374198437e96",
   "mode": "Bounded replay \u00b7 manual decisions",
   "source": "https://github.com/sphoorthi340-bit/notification-optimizer"
 }

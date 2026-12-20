@@ -17,7 +17,7 @@
     "credit": "Public repository maintained by S Shashank Sphoorthi; original attribution remains in the source.",
     "demo": "demos/mesh/",
     "case": "projects/mesh/",
-    "sourceRevision": "639f895a27faad5a39dde931e93ff007e855b534"
+    "sourceRevision": "67a551570e07208d01eb0001b68fbc11480be89a"
   },
   {
     "id": "signal",
@@ -37,7 +37,7 @@
     "credit": "Public repository maintained by S Shashank Sphoorthi; original attribution remains in the source.",
     "demo": "demos/signal/",
     "case": "projects/signal/",
-    "sourceRevision": "fea32e6373e856dde8ed7490554388fd5dcd3ad4"
+    "sourceRevision": "6c56cd9b5a2f0f8350e9e08da24ed3c7a489d2ac"
   },
   {
     "id": "message",
@@ -57,7 +57,7 @@
     "credit": "Public repository maintained by S Shashank Sphoorthi; original attribution remains in the source.",
     "demo": "demos/message/",
     "case": "projects/message/",
-    "sourceRevision": "7c159efe8a23dcee8c12cc33cf7399909cf875b2"
+    "sourceRevision": "2a58ca0b104fa3f7804f9fccf8056cecd79e8c20"
   },
   {
     "id": "rice",
@@ -84,21 +84,22 @@
     "id": "incident",
     "repo": "sahayak",
     "title": "SAHAYAK · Incident dashboard",
-    "mode": "Offline drill · existing React widgets",
+    "mode": "Live FastAPI application · fictional events",
     "action": "Start an incident drill",
-    "desc": "Create two fictional reports and switch between citizen, leader and responder views.",
-    "stack": "React · original FastAPI / SQLite path",
-    "proof": "19 backend tests; local store isolation and reconnect replay",
-    "limit": "This static drill does not establish hosted backend isolation or stale-network recovery.",
-    "decision": "A build-time sample transport supplies the original role widgets. Replaying the same IDs exercises alert deduplication without sending an emergency message.",
-    "diagram": "Original: ESP-NOW → serial → FastAPI / SQLite → SSE → React\nHosted drill: fictional local events → alert merge by ID → same React role widgets",
-    "source": "frontend/src/demo/api.js",
-    "test": "frontend/src/demo/store.test.mjs",
+    "desc": "Start the original five-event software scenario and switch between citizen, leader and responder views.",
+    "stack": "React · FastAPI · SQLite · SSE",
+    "proof": "20 Python tests; hosted guest isolation, secure cookies, scenario and reset",
+    "limit": "Free host sleeps; one-hour guest state is disposable. Radio and AI are not connected.",
+    "decision": "Each guest owns an existing FastAPI app, SQLite database and SSE queues. Refresh rehydrates report IDs; reset rotates the guest generation.",
+    "diagram": "Original: ESP-NOW → serial → FastAPI / SQLite → SSE → React\nHosted: isolated fictional scenario → guest SQLite → real SSE → same React widgets",
+    "source": "backend/demo_host.py",
+    "test": "backend/tests/test_demo_host.py",
     "preview": "docs/preview/incident-1440.png",
     "credit": "Public repository maintained by S Shashank Sphoorthi; original attribution remains in the source.",
-    "demo": "demos/incident/",
+    "demo": "https://sahayak-incident-demo.onrender.com/",
     "case": "projects/incident/",
-    "sourceRevision": "9b8669e6551553846d2319e70701352523338e9f"
+    "sourceRevision": "0f418047d1f4079f92a8ec9359e6841e2be27b7b",
+    "url": "https://sahayak-incident-demo.onrender.com/"
   },
   {
     "id": "stitch",
@@ -119,7 +120,7 @@
     "credit": "Public repository maintained by S Shashank Sphoorthi; original attribution remains in the source.",
     "demo": "https://stitchflow-guest-demo.onrender.com/",
     "case": "projects/stitch/",
-    "sourceRevision": "edb709f2cf86829d37f5d33a379a7086518c74d4"
+    "sourceRevision": "bf11a52a5d2d18297e968ceafe00c75267fba394"
   },
   {
     "id": "decision",
@@ -139,7 +140,7 @@
     "credit": "Team Praxis · Meta PyTorch OpenEnv Hackathon 2025",
     "demo": "demos/decision/",
     "case": "projects/decision/",
-    "sourceRevision": "2a5e0033bb0d824c0f0ed74c4e0d74db59402dbe"
+    "sourceRevision": "859cffb733860e53817836463c98374198437e96"
   },
   {
     "id": "rebuild",
@@ -159,6 +160,6 @@
     "credit": "Public repository maintained by S Shashank Sphoorthi; original attribution remains in the source.",
     "demo": "demos/rebuild/",
     "case": "projects/rebuild/",
-    "sourceRevision": "dc15c5123cfff89684f4c36f8f7b548f62b34be5"
+    "sourceRevision": "679ffd0153e29a82e334afa13775cc6021bb6bf6"
   }
 ]
