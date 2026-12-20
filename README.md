@@ -4,7 +4,7 @@ A static catalogue of embedded systems, electronics and application projects, wi
 
 [Open the portfolio](https://sphoorthi340-bit.github.io/Tech-Portfolio-Website/)
 
-The first three labs cover LoRa routing, LM35 signal conditioning and authenticated ESP32 messages. The application catalogue includes real Streamlit inference, a real isolated Express guest shop, an offline React incident drill, deterministic notification-task replay and actual Flutter widgets with local sample data. Each page identifies its mode, validation and limitations. Original prototype photos are retained; software animations are not presented as physical measurements.
+The first three labs cover LoRa routing, LM35 signal conditioning and authenticated ESP32 messages. The application catalogue includes real Streamlit inference, a real isolated Express guest shop, a real isolated FastAPI/SQLite/SSE incident drill with an offline React fallback, deterministic notification-task replay and actual Flutter widgets with local sample data. Each page identifies its mode, validation and limitations. Original prototype photos are retained; software animations are not presented as physical measurements.
 
 ## Reproduce and verify
 

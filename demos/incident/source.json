@@ -1,6 +1,6 @@
 {
   "repository": "sahayak",
-  "sourceRevision": "9b8669e6551553846d2319e70701352523338e9f",
-  "mode": "Offline drill \u00b7 existing React widgets",
-  "source": "https://github.com/sphoorthi340-bit/sahayak"
+  "sourceRevision": "0f418047d1f4079f92a8ec9359e6841e2be27b7b",
+  "mode": "Offline React fallback; no server events",
+  "build": "VITE_SHOWCASE_DEMO=true SAHAYAK_BASE_PATH=/Tech-Portfolio-Website/demos/incident/ npm --prefix frontend run build"
 }
