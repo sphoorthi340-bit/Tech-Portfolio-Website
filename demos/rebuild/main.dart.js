@@ -30501,7 +30501,7 @@ $S:2}
 A.aE_.prototype={
 $1(a){var s=A.dO().b
 s=s==null?null:s.canvasKitBaseUrl
-return(s==null?"https://www.gstatic.com/flutter-canvaskit/035316565ad77281a75305515e4682e6c4c6f7ca/":s)+a},
+return(s==null?"canvaskit/":s)+a},
 $S:49}
 A.a63.prototype={
 dO(a,b){var s,r=this.a

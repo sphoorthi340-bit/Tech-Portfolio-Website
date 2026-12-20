@@ -2,5 +2,5 @@
   "repository": "Rebuild-Transformation-Tracker",
   "sourceRevision": "f7a09cfdc5062d803707f4cb234ea74f5f70642c",
   "mode": "Actual Flutter widgets with local fictional data",
-  "build": "flutter build web --dart-define=SHOWCASE_DEMO=true --base-href=/Tech-Portfolio-Website/demos/rebuild/ --pwa-strategy=none"
+  "build": "flutter build web --dart-define=SHOWCASE_DEMO=true --base-href=/Tech-Portfolio-Website/demos/rebuild/ --no-web-resources-cdn --pwa-strategy=none"
 }
