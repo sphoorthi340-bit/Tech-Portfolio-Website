@@ -41,7 +41,7 @@ const manifest=require('../projects.json');
   await page.waitForFunction(()=>getComputedStyle(document.querySelector('#incoming')).animationName==='incoming');
   await page.getByRole('button',{name:'Replay route',exact:false}).click();
   assert.equal(await page.locator('#incoming').evaluate(e=>getComputedStyle(e).animationIterationCount),'1');
-  await page.emulateMedia({reducedMotion:'reduce'});assert.equal(await page.locator('#replay-art').isDisabled(),true);
+  await page.emulateMedia({reducedMotion:'reduce'});await page.waitForFunction(()=>document.querySelector('#replay-art').disabled);assert.equal(await page.locator('#replay-art').isDisabled(),true);
   console.log('PASS: fixture-backed failure/recompute/reset by keyboard at four widths; CTA, motion/replay, no-JS fallback, 8 case/preview/source mappings; zero homepage backend requests.');
  }finally{await browser?.close();server.kill();}
 })().catch(e=>{console.error(e);process.exitCode=1});
