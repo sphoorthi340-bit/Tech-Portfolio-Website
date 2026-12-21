@@ -1,1 +1,10 @@
-{"name":"engineering-showcase","private":true,"scripts":{"test":"node tests/visitor.cjs"},"devDependencies":{"playwright":"1.62.1"}}
+{
+  "name": "engineering-showcase",
+  "private": true,
+  "scripts": {
+    "test": "node tests/visitor.cjs && node tests/field-radio.cjs"
+  },
+  "devDependencies": {
+    "playwright": "1.62.1"
+  }
+}
